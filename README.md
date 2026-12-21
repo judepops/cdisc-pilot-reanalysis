@@ -8,6 +8,12 @@ A reanalysis of a public phase 2 clinical trial (the CDISC pilot study, CDISCPIL
 
 ## Plan
 
+![Project plan: rebuild, analyse in R, repeat in SAS, two-agent data review, write up](figures/project_schematic.png)
+
+Top: statistical analysis (steps 1 to 3). Bottom: data review (step 4). Right: write-up (step 5).
+
+<sub>Vector version: [PDF](figures/project_schematic.pdf) · [SVG](figures/project_schematic.svg)</sub>
+
 1. **Rebuild** the analysis-ready datasets from the raw data and check them against the official ones.
 2. **Analyse in R**: ANCOVA, a mixed model for repeated measures (MMRM), Kaplan-Meier and a Cox model, compared with the published study report.
 3. **Repeat in SAS**: run the same analyses in SAS and compare R, SAS and the published values, explaining where the two languages differ by default.
