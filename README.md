@@ -23,7 +23,3 @@ Top: statistical analysis (steps 1 to 3). Bottom: data review (step 4). Right: w
 ## Data and attribution
 
 The data is the CDISC SDTM/ADaM Pilot Project dataset, provided by CDISC at https://github.com/cdisc-org/sdtm-adam-pilot-project under the terms in that repository. It is de-identified legacy trial data released for teaching and testing. No data is stored here, and the source files are not modified. Planted errors go only in derived copies.
-
-## Limits
-
-This is a learning project on a widely used teaching dataset. It makes no new claim about the drug and is not clinical trial work experience.
