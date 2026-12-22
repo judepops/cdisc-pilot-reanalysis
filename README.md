@@ -28,9 +28,9 @@ To run it, from the repository root:
 
 ```
 bash scripts/download_data.sh                                     # fetch the public data into data/raw
-pip install -r requirements.txt                                   # Python packages
-Rscript -e 'install.packages(c("emmeans", "mmrm", "survival"))'   # R packages
-jupyter execute walkthrough.ipynb                                 # or open it in Jupyter
+pip install -r requirements.txt                                   # python packages
+Rscript -e 'install.packages(c("emmeans", "mmrm", "survival"))'   # r packages
+jupyter execute walkthrough.ipynb                                 # or open it in jupyter
 ```
 
 ## Data and attribution
